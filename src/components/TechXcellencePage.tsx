@@ -242,33 +242,36 @@ export function TechXcellencePage() {
         <div className="hero-grid" aria-hidden="true" />
         <div className="hero-content">
          {/* PASTE THE LOGOS CONTAINER HERE */}
+   <header className="site-nav"></header>
 <div style={{ position: 'absolute', top: 0, left: 0, width: '100%', zIndex: 100, padding: '20px 40px', boxSizing: 'border-box' }}>
-  
-  {/* Top Bar: 4 Logos & Clean Single Nav */}
-  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%' }}>
+  <div style={{ 
+    display: 'flex', 
+    justifyContent: 'space-between', 
+    alignItems: 'center', 
+    width: '100%', 
+    padding: '10px 20px',
+    flexWrap: 'wrap',
+    gap: '10px'
+  }}>
     
-    {/* LEFT SIDE: Two Logos */}
-    <div style={{ display: 'flex', gap: '20px', alignItems: 'center' }}>
-      <img src="/aiems.png" alt="Logo 1" style={{ height: '60px', width: 'auto', objectFit: 'contain' }} />
-      <img src="/bagalkote.png" alt="Logo 2" style={{ height: '60px', width: 'auto', objectFit: 'contain' }} />
+    {/* Left Side: Your two chosen logos */}
+    <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+      <img src="/aiems.png" alt="AIEMS Logo" style={{ height: '70px', width: 'auto', objectFit: 'contain' }} />
+      <img src="/bagalkote.png" alt="Bagalkote Logo" style={{ height: '70px', width: '70px', objectFit: 'contain' }} />
     </div>
 
-    {/* MIDDLE: One Circular Logo */}
-    
-
-    {/* RIGHT SIDE: One Logo + SINGLE Nav Links + Register */}
-    <div style={{ display: 'flex', alignItems: 'center', gap: '25px' }}>
-      <img src="/" alt="" style={{ height: '60px', width: 'auto', objectFit: 'contain' }} />
-      
-      <nav style={{ display: 'flex', gap: '20px', alignItems: 'center' }}>
-        <a href="#about" style={{ color: 'white', textDecoration: 'none', fontSize: '14px', letterSpacing: '1px' }}>ABOUT</a>
-        <a href="#themes" style={{ color: 'white', textDecoration: 'none', fontSize: '14px', letterSpacing: '1px' }}>THEMES</a>
-        <a href="#rules" style={{ color: 'white', textDecoration: 'none', fontSize: '14px', letterSpacing: '1px' }}>RULES</a>
-        
-        <Button asChild variant="eventOutline" size="sm">
-          <a href="#register">Register</a>
-        </Button>
+    {/* Right Side: Navigation Links & Register Button */}
+    <div style={{ display: 'flex', alignItems: 'center', gap: '15px', flexWrap: 'wrap' }}>
+      <nav aria-label="Main navigation" style={{ display: 'flex', gap: '15px' }}>
+        <a href="#about" style={{ color: '#fff', textDecoration: 'none', fontSize: '13px' }}>ABOUT</a>
+        <a href="#themes" style={{ color: '#fff', textDecoration: 'none', fontSize: '13px' }}>THEMES</a>
+        <a href="#rules" style={{ color: '#fff', textDecoration: 'none', fontSize: '13px' }}>RULES</a>
       </nav>
+      
+      <Button asChild variant="eventOutline" size="sm">
+        <a href="#register">Register</a>
+      </Button>
+  
     </div>
 
   </div>
