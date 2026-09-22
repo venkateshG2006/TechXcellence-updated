@@ -25,6 +25,7 @@ import {
   type ReactNode,
 } from "react";
 
+
 import heroImage from "@/assets/techxcellence-circuit-city.jpg";
 import { Button } from "@/components/ui/button";
 
@@ -233,32 +234,59 @@ export function TechXcellencePage() {
   return (
     <main className="event-shell">
       <ParticleField />
-      <header className="site-nav">
-        <a href="#top" className="brand-mark" aria-label="TechXcellence home">
-          <Orbit aria-hidden="true" />
-          <span>TX<span>26</span></span>
-        </a>
-        <nav aria-label="Main navigation">
-          <a href="#about">About</a>
-          <a href="#themes">Themes</a>
-          <a href="#rules">Rules</a>
-        </nav>
-        <Button asChild variant="eventOutline" size="sm">
-          <a href="#register">Register</a>
-        </Button>
-      </header>
-
-      <section id="top" className="hero-section">
+      <header>
+</header>
+     <section id="top" className="hero-section">
         <img src={heroImage} alt="Futuristic city connected by cyan and orange energy pathways" width={1920} height={1080} className="hero-image" />
         <div className="hero-shade" />
         <div className="hero-grid" aria-hidden="true" />
         <div className="hero-content">
-          <div className="college-lockup animate-fade-in">
-            <span className="college-kicker"><Zap size={13} /> Official college event</span>
-            <p>AMRUTHA INSTITUTE OF ENGINEERING AND MANAGEMENT SCIENCES</p>
-            <span>BIDADI, BENGALURU — 562109</span>
-            <small>Recognized &amp; Approved by Govt of Karnataka, AICTE and UGC, New Delhi <i /> Accredited by NAAC with B++</small>
-          </div>
+         {/* PASTE THE LOGOS CONTAINER HERE */}
+<div style={{ position: 'absolute', top: 0, left: 0, width: '100%', zIndex: 100, padding: '20px 40px', boxSizing: 'border-box' }}>
+  
+  {/* Top Bar: 4 Logos & Clean Single Nav */}
+  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%' }}>
+    
+    {/* LEFT SIDE: Two Logos */}
+    <div style={{ display: 'flex', gap: '20px', alignItems: 'center' }}>
+      <img src="/aiems.png" alt="Logo 1" style={{ height: '60px', width: 'auto', objectFit: 'contain' }} />
+      <img src="/bagalkote.png" alt="Logo 2" style={{ height: '60px', width: 'auto', objectFit: 'contain' }} />
+    </div>
+
+    {/* MIDDLE: One Circular Logo */}
+    
+
+    {/* RIGHT SIDE: One Logo + SINGLE Nav Links + Register */}
+    <div style={{ display: 'flex', alignItems: 'center', gap: '25px' }}>
+      <img src="/" alt="" style={{ height: '60px', width: 'auto', objectFit: 'contain' }} />
+      
+      <nav style={{ display: 'flex', gap: '20px', alignItems: 'center' }}>
+        <a href="#about" style={{ color: 'white', textDecoration: 'none', fontSize: '14px', letterSpacing: '1px' }}>ABOUT</a>
+        <a href="#themes" style={{ color: 'white', textDecoration: 'none', fontSize: '14px', letterSpacing: '1px' }}>THEMES</a>
+        <a href="#rules" style={{ color: 'white', textDecoration: 'none', fontSize: '14px', letterSpacing: '1px' }}>RULES</a>
+        
+        <Button asChild variant="eventOutline" size="sm">
+          <a href="#register">Register</a>
+        </Button>
+      </nav>
+    </div>
+
+  </div>
+
+  {/* College Name Full Line Underneath */}
+  <div style={{ textAlign: 'center', width: '100%', marginTop: '20px' }}>
+    <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '13px', letterSpacing: '2px', color: '#cccccc', marginBottom: '4px' }}>
+      <Zap size={14} /> OFFICIAL COLLEGE EVENT
+    </span>
+    <h1 style={{ fontSize: '24px', fontWeight: '700', letterSpacing: '1px', margin: '4px 0', color: '#ffffff' }}>
+      AMRUTHA INSTITUTE OF ENGINEERING AND MANAGEMENT SCIENCES
+    </h1>
+    <p style={{ fontSize: '14px', color: '#cccccc', margin: '2px 0' }}>BIDADIN, BENGALURU – 562109</p>
+    <small style={{ fontSize: '12px', color: '#aaaaaa' }}>Recognized & Approved by Govt of Karnataka, AICTE and UGC, New Delhi &bull; Accredited by NAAC with B++</small>
+  </div>
+
+</div>
+
 
           <div className="hero-heading">
             <p className="event-kicker">PRESENTS <span>TECHXCELLENCE 2026</span> — NATIONAL LEVEL 24-HOUR HACKATHON</p>
