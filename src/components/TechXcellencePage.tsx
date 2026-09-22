@@ -235,8 +235,8 @@ export function TechXcellencePage() {
     <main className="event-shell">
       <ParticleField />
       <header>
-</header>
-     <section id="top" className="hero-section">
+      </header>
+      <section id="top" className="hero-section">
         <img src={heroImage} alt="Futuristic city connected by cyan and orange energy pathways" width={1920} height={1080} className="hero-image" />
         <div className="hero-shade" />
         <div className="hero-grid" aria-hidden="true" />
@@ -254,11 +254,7 @@ export function TechXcellencePage() {
     gap: '10px'
   }}>
     
-    {/* Left Side: Your two chosen logos */}
-    <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-      <img src="/aiems.png" alt="AIEMS Logo" style={{ height: '70px', width: 'auto', objectFit: 'contain' }} />
-      <img src="/bagalkote.png" alt="Bagalkote Logo" style={{ height: '70px', width: '70px', objectFit: 'contain' }} />
-    </div>
+   
 
     {/* Right Side: Navigation Links & Register Button */}
     <div style={{ display: 'flex', alignItems: 'center', gap: '15px', flexWrap: 'wrap' }}>
@@ -276,21 +272,17 @@ export function TechXcellencePage() {
 
   </div>
 
-  {/* College Name Full Line Underneath */}
-  <div style={{ textAlign: 'center', width: '100%', marginTop: '20px' }}>
-    <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '13px', letterSpacing: '2px', color: '#cccccc', marginBottom: '4px' }}>
-      <Zap size={14} /> OFFICIAL COLLEGE EVENT
-    </span>
-    <h1 style={{ fontSize: '24px', fontWeight: '700', letterSpacing: '1px', margin: '4px 0', color: '#ffffff' }}>
-      AMRUTHA INSTITUTE OF ENGINEERING AND MANAGEMENT SCIENCES
-    </h1>
-    <p style={{ fontSize: '14px', color: '#cccccc', margin: '2px 0' }}>BIDADIN, BENGALURU – 562109</p>
-    <small style={{ fontSize: '12px', color: '#aaaaaa' }}>Recognized & Approved by Govt of Karnataka, AICTE and UGC, New Delhi &bull; Accredited by NAAC with B++</small>
-  </div>
-
+ 
+<div style={{ textAlign: 'center', width: '100%', marginTop: '25px', padding: '0 20px' }}>
+  <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '12px', color: '#ffffff' }}>
+    OFFICIAL COLLEGE EVENT
+  </span>
+  <h2 style={{ fontSize: '20px', fontWeight: '700', color: '#ffffff', margin: '6px 0', letterSpacing: '0.5px' }}>
+    AMRUTHA INSTITUTE OF ENGINEERING AND MANAGEMENT SCIENCES
+  </h2>
+  <p style={{ fontSize: '13px', color: '#cccccc', margin: '3px 0' }}>BIDADIN, BENGALURU – 562109</p>
+  <small style={{ fontSize: '11px', color: '#aaaaaa' }}>Recognized & Approved by Govt of Karnataka, AICTE and UGC, New Delhi &bull; Accredited by NAAC with B++</small>
 </div>
-
-
           <div className="hero-heading">
             <p className="event-kicker">PRESENTS <span>TECHXCELLENCE 2026</span> — NATIONAL LEVEL 24-HOUR HACKATHON</p>
             <h1>Tech<span>X</span>cellence <em>2026</em></h1>
@@ -309,10 +301,12 @@ export function TechXcellencePage() {
             <CountdownClock />
           </div>
         </div>
+        </div>
         <a className="scroll-cue" href="#about" aria-label="Scroll to about">
           <ArrowDown />
         </a>
       </section>
+      
 
       <section id="about" className="content-section">
         <Reveal className="section-heading">
