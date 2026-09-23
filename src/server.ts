@@ -52,7 +52,8 @@ function withSecurityHeaders(response: Response): Response {
       "base-uri 'self'; " +
       "object-src 'none'; " +
       "frame-ancestors 'none'; " +
-      "script-src 'self'; " +
+      "script-src 'self' 'unsafe-inline'; " +
+      "worker-src 'self' blob:; " +
       "style-src 'self' 'unsafe-inline'; " +
       "img-src 'self' data: blob:; " +
       "font-src 'self' data:; " +
